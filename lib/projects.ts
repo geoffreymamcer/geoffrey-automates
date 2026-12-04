@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { TrendingUp, Bot, BarChart3, Stethoscope, Flame, Home, Code2, Target } from 'lucide-react';
+import { TrendingUp, Bot, BarChart3, Stethoscope, Flame, Home, Code2, Target, Wrench } from 'lucide-react';
 
 export interface Project {
   id: string;
@@ -19,6 +19,32 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: 'tina-ai-receptionist',
+    title: 'Tina: AI Receptionist Agent',
+    category: 'ghl',
+    categoryLabel: 'n8n + Gemini + Supabase RAG Agent (Demo Build)',
+    subtitle: 'Multi-turn AI receptionist for an auto repair shop that answers from the shop\'s knowledge base, books real calendar appointments, and hands off to a human on Slack.',
+    metrics: [
+      { label: 'Test Scenarios', value: '19 / 19 Pass' },
+      { label: 'Double Bookings', value: '0' },
+      { label: 'Agent Failures Fixed', value: '5' }
+    ],
+    problem: 'Small repair shops can\'t staff the phone and chat all day. Unanswered customers go elsewhere, and manual booking leads to double bookings and wrong times.',
+    solution: 'Built a conversational agent that answers only from the shop\'s own knowledge base using RAG, checks real availability in Google Calendar, books after the customer confirms, and routes cancellations, complaints, and emergencies to a person on Slack.',
+    architecture: [
+      'Built a RAG knowledge base: the shop\'s Google Doc is chunked, embedded with Gemini, and stored in Supabase pgvector, with conversation memory kept in Postgres.',
+      'Gave the agent 4 tools as n8n sub-workflows: knowledge-base search, availability check, booking, and human handoff to Slack (high priority for emergencies).',
+      'Calculated availability in code, not by the AI: a JavaScript slot engine enforces hours, lunch breaks, Sundays and holidays, same-day notice, and overlaps in the shop\'s timezone.',
+      'Added three safety layers before any booking: explicit customer confirmation, a re-check of the slot, and validation that writes to Calendar, Sheets, and Gmail only for a real open slot.',
+      'Passed 19 / 19 tests and fixed 5 real agent failures, including a 10-call tool loop and the AI silently "correcting" a customer\'s email address.'
+    ],
+    stack: ['n8n', 'Gemini API', 'Supabase (pgvector)', 'RAG', 'Google Calendar', 'Slack', 'JavaScript'],
+    imageGradient: 'bg-gradient-to-br from-neutral-800 via-zinc-900 to-black',
+    icon: Wrench,
+    liveUrl: 'https://app.notion.com/p/4277113faf3d814d92d7c563f87b34c7',
+    liveUrlLabel: 'View Case Study'
+  },
   {
     id: 'ai-lead-qualifier',
     title: 'AI Lead Qualifier',

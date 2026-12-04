@@ -85,7 +85,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 Resume &bull; Mark Geoffrey A. Batocabe
               </h3>
               <p className="text-[10px] sm:text-xs text-neutral-500 dark:text-zinc-400 truncate">
-                GoHighLevel &amp; Automation Specialist
+                GoHighLevel &amp; AI Automation Specialist
               </p>
             </div>
           </div>
@@ -131,7 +131,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 MARK GEOFFREY A. BATOCABE
               </h1>
               <p className="text-neutral-800 dark:text-zinc-200 font-bold text-sm sm:text-base mt-1">
-                GoHighLevel &amp; Automation Specialist
+                GoHighLevel &amp; AI Automation Specialist
               </p>
               <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-neutral-600 dark:text-zinc-400 mt-2 font-mono">
                 <span className="flex items-center gap-1">
@@ -168,7 +168,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               SUMMARY
             </h2>
             <p className="text-neutral-700 dark:text-zinc-300 leading-relaxed">
-              GoHighLevel automation specialist who builds lead-to-booking, lead reactivation, and payment collection systems: CRM pipelines, conditional workflows, AI assistants, and integrations. A full-stack development background (MERN, C#/.NET) lets me go beyond GHL&apos;s built-in features with webhooks, APIs, n8n, and custom AI logic. Every build ships tested, documented, and with a walkthrough video.
+              GoHighLevel automation specialist who builds lead-to-booking, lead reactivation, and payment collection systems: CRM pipelines, conditional workflows, AI agents and assistants, and integrations. A full-stack development background (MERN, C#/.NET) lets me go beyond GHL&apos;s built-in features with webhooks, APIs, n8n, RAG, and custom AI logic. Every build ships tested, documented, and with a walkthrough video.
             </p>
           </div>
 
@@ -188,7 +188,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               <div className="p-3.5 rounded-xl bg-neutral-50 dark:bg-zinc-900/60 border border-neutral-200 dark:border-zinc-800">
                 <div className="font-bold text-neutral-900 dark:text-white mb-1">Automation &amp; AI:</div>
                 <div className="text-neutral-600 dark:text-zinc-400">
-                  n8n, Make.com, Zapier, Google Apps Script, Gemini API, REST APIs, webhooks, Slack, Google Sheets, A2P/TCPA and DND compliance.
+                  n8n, Make.com, Zapier, Google Apps Script, Gemini API, AI agents, tool calling, RAG, Supabase (pgvector), REST APIs, webhooks, Slack, Google Sheets, A2P/TCPA and DND compliance.
                 </div>
               </div>
 
@@ -241,6 +241,34 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <li className="flex items-start gap-1.5">
                     <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
                     <span>Enforced opt-outs with DND in GoHighLevel and added a fail-safe JSON parser; passed all 6 end-to-end QA scenarios.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="p-4 rounded-xl bg-neutral-50 dark:bg-zinc-900/60 border border-neutral-200 dark:border-zinc-800">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <span className="font-bold text-neutral-900 dark:text-white">
+                    Tina: AI Receptionist Agent (Auto Repair)
+                  </span>
+                  <span className="font-mono text-xs font-semibold text-neutral-600 dark:text-zinc-400">
+                    n8n &bull; Gemini &bull; Supabase &bull; Calendar
+                  </span>
+                </div>
+                <p className="text-xs text-neutral-500 dark:text-zinc-400 mb-2 italic">
+                  Demo build on simulated data, with video walkthrough and case study.
+                </p>
+                <ul className="space-y-1 text-xs text-neutral-700 dark:text-zinc-300">
+                  <li className="flex items-start gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                    <span>Built a multi-turn AI agent that answers only from the shop&apos;s knowledge base using RAG (Gemini embeddings in Supabase pgvector), with conversation memory in Postgres.</span>
+                  </li>
+                  <li className="flex items-start gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                    <span>Gave the agent 4 tools as n8n sub-workflows: a code-based slot engine enforces hours, lunch, holidays, and overlaps, and the booking tool re-checks and validates before writing to Calendar, Sheets, and Gmail.</span>
+                  </li>
+                  <li className="flex items-start gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                    <span>Passed 19/19 tests and fixed 5 agent failures, including a 10-call tool loop and the AI altering an email.</span>
                   </li>
                 </ul>
               </div>
@@ -454,20 +482,16 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <span className="font-mono text-xs text-neutral-500">Feb 2026 – Jun 2026</span>
               </div>
               <div className="text-xs font-semibold text-neutral-700 dark:text-zinc-400 mb-2">
-                Quezon National Highschool &bull; Lucena City
+                Quezon National High School &bull; Lucena City
               </div>
               <ul className="space-y-1.5 text-xs text-neutral-700 dark:text-zinc-300">
                 <li className="flex items-start gap-1.5">
                   <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
-                  <span>Developed and deployed a locally hosted web application for the HR department to centralize and manage teacher records securely.</span>
+                  <span>Developed and deployed a locally hosted HR web application that centralized records for 300+ faculty members.</span>
                 </li>
                 <li className="flex items-start gap-1.5">
                   <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
-                  <span>Digitized HR record management for 300+ faculty records, reducing manual paperwork and improving retrieval efficiency.</span>
-                </li>
-                <li className="flex items-start gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
-                  <span>Integrated data analytics features, including an automated tracking system to monitor expiring teaching licenses and ensure staff compliance.</span>
+                  <span>Built an automated tracker that flags expiring teaching licenses so HR can keep staff compliant.</span>
                 </li>
               </ul>
             </div>
@@ -492,6 +516,16 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               <p className="text-xs text-neutral-500 dark:text-zinc-400 mt-1 font-medium">
                 Specialization: Web and Mobile Application Development
               </p>
+              <ul className="space-y-1 text-xs text-neutral-700 dark:text-zinc-300 mt-2">
+                <li className="flex items-start gap-1.5">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                  <span>Thesis: MERN-stack eye clinic EMR with an AI-powered Ishihara color vision test and JWT/RBAC security.</span>
+                </li>
+                <li className="flex items-start gap-1.5">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                  <span>In progress: Google Data Analytics and Google IT Support Professional Certificates.</span>
+                </li>
+              </ul>
             </div>
           </div>
 
