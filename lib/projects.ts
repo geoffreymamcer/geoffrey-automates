@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { TrendingUp, Bot, BarChart3, Stethoscope, Flame, Home, Code2, Target, Wrench } from 'lucide-react';
+import { TrendingUp, Bot, BarChart3, Stethoscope, Flame, Home, Code2, Target, Wrench, Building2 } from 'lucide-react';
 
 export interface Project {
   id: string;
@@ -19,6 +19,32 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: 'max-ai-maintenance-coordinator',
+    title: 'Max: AI Maintenance Coordinator',
+    category: 'ghl',
+    categoryLabel: 'n8n + Gemini Vision + Supabase Agent (Demo Build)',
+    subtitle: 'Autonomous AI agent for a property manager that triages tenant repair photos, dispatches vendors with Accept / Decline offers, and keeps every money and safety decision with code or a human.',
+    metrics: [
+      { label: 'Test Scenarios', value: '16 / 16 Pass' },
+      { label: 'Agent Tools', value: '8 Sub-workflows' },
+      { label: 'Unapproved Dispatches', value: '0' }
+    ],
+    problem: 'Property managers spend hours every week reading repair requests, judging urgency, calling vendors one by one, and chasing approvals. Emergencies get buried in routine requests, and jobs fall through the cracks when a vendor never answers.',
+    solution: 'Built an event-driven agent that runs the full work order lifecycle across tenant, AI, vendor, and manager: Gemini vision triages the photo, code applies the business rules, vendors accept or decline by email, and expensive or tenant-caused jobs wait for a manager\'s Slack approval.',
+    architecture: [
+      'Used Gemini vision with a strict output schema to read tenant photos and descriptions, detecting category, safety flags, likely tenant-caused damage, and photos that don\'t match the request.',
+      'Kept urgency, SLA deadlines (business days, Phoenix time), cost estimates, and approval rules in code, with Postgres check constraints as a final guard.',
+      'Gave the agent 8 tool sub-workflows; dispatch_vendor refuses jobs without approval or to declined vendors, and the agent only passes IDs so it can never retype tenant data or costs.',
+      'Emailed vendors Accept / Decline job offers with automatic re-dispatch on a decline or timeout; jobs over $500 or tenant-caused pause for a manager\'s Approve / Reject in Slack.',
+      'Added an hourly SLA watchdog, a daily AI digest, and an error handler on every workflow. Passed 16 / 16 tests, including prompt injection and AI failure, and fixed 6 real bugs.'
+    ],
+    stack: ['n8n', 'Gemini Vision', 'Supabase', 'Gmail', 'Slack', 'Google Calendar', 'JavaScript'],
+    imageGradient: 'bg-gradient-to-br from-zinc-900 via-neutral-950 to-black',
+    icon: Building2,
+    liveUrl: 'https://app.notion.com/p/42f7113faf3d81a8b396d1a16d4cfee1',
+    liveUrlLabel: 'View Case Study'
+  },
   {
     id: 'tina-ai-receptionist',
     title: 'Tina: AI Receptionist Agent',

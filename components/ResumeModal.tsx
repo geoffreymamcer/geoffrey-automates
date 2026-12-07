@@ -188,7 +188,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               <div className="p-3.5 rounded-xl bg-neutral-50 dark:bg-zinc-900/60 border border-neutral-200 dark:border-zinc-800">
                 <div className="font-bold text-neutral-900 dark:text-white mb-1">Automation &amp; AI:</div>
                 <div className="text-neutral-600 dark:text-zinc-400">
-                  n8n, Make.com, Zapier, Google Apps Script, Gemini API, AI agents, tool calling, RAG, Supabase (pgvector), REST APIs, webhooks, Slack, Google Sheets, A2P/TCPA and DND compliance.
+                  n8n, Make.com, Zapier, Google Apps Script, Gemini API, AI agents, tool calling, vision AI, RAG, Supabase (pgvector), REST APIs, webhooks, Slack, Google Sheets, A2P/TCPA and DND compliance.
                 </div>
               </div>
 
@@ -216,6 +216,30 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
             <div className="space-y-4">
               
+              <div className="p-4 rounded-xl bg-neutral-50 dark:bg-zinc-900/60 border border-neutral-200 dark:border-zinc-800">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <span className="font-bold text-neutral-900 dark:text-white">
+                    Max: AI Maintenance Coordinator (Property Management)
+                  </span>
+                  <span className="font-mono text-xs font-semibold text-neutral-600 dark:text-zinc-400">
+                    n8n &bull; Gemini Vision &bull; Supabase &bull; Slack
+                  </span>
+                </div>
+                <p className="text-xs text-neutral-500 dark:text-zinc-400 mb-2 italic">
+                  Demo build on simulated data, with video walkthrough and case study.
+                </p>
+                <ul className="space-y-1 text-xs text-neutral-700 dark:text-zinc-300">
+                  <li className="flex items-start gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                    <span>Built an event-driven AI agent with 8 tool sub-workflows: Gemini vision triages tenant photos, and vendors get Accept/Decline job offers by email, with automatic re-dispatch on a decline or timeout.</span>
+                  </li>
+                  <li className="flex items-start gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-black dark:text-white shrink-0 mt-0.5" />
+                    <span>Kept urgency, SLA, cost, and approval rules in code; jobs over $500 or tenant-caused pause for a manager&apos;s Slack approval. Passed 16/16 tests, including prompt injection and AI failure.</span>
+                  </li>
+                </ul>
+              </div>
+
               {/* Project 1 */}
               <div className="p-4 rounded-xl bg-neutral-50 dark:bg-zinc-900/60 border border-neutral-200 dark:border-zinc-800">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
